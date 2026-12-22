@@ -1,0 +1,1 @@
+“Welcome to Secret Santa 2026 – KSEB Office. Employees register using Employee ID and Name. Each person receives a private access code. Admin starts the draw and locks registrations only after confirmation. Each employee sees only their assigned name—never their own. Deployed via GitHub and Vercel with Neon database.”
